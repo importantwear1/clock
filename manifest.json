@@ -2,7 +2,7 @@
     "name": "Minimalist Clock",
     "short_name": "Clock",
     "description": "A minimalist analog clock with pure black and white design",
-    "start_url": "/index.html",
+    "start_url": "./index.html",
     "display": "fullscreen",
     "orientation": "landscape",
     "background_color": "#000000",
